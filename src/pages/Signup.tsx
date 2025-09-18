@@ -15,7 +15,7 @@ export const Signup = () => {
     agency: "No",
   });
   const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-  const isEmailValid = (email) => emailRegex.test(email);
+  const isEmailValid = (email: any) => emailRegex.test(email);
   const [emailError, setemailError] = useState(false);
 
   // Check if all required fields are filled

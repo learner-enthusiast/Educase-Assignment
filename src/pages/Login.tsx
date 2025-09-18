@@ -31,7 +31,7 @@ export const Login = () => {
     setPassword(e.target.value);
   };
   const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-  const isEmailValid = (email) => emailRegex.test(email);
+  const isEmailValid = (email: any) => emailRegex.test(email);
   const [emailError, setEmailError] = useState(false);
   return (
     <div className="px-[24px] py-[36px] gap-[24px] flex flex-col ">
