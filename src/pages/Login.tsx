@@ -11,7 +11,7 @@ export const Login = () => {
   const [user, setUser] = useState("");
   const [password, setPassword] = useState("");
   useEffect(() => {
-    if (!!user && !!password) {
+    if (!!user && !!password && !!isEmailValid(user)) {
       setDisabled(false);
     } else {
       setDisabled(true);
